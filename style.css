@@ -1,0 +1,26 @@
+body {
+    background-color: firebrick;
+}
+
+.ert {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+button {
+    margin-bottom: 10000px;
+    border-radius: 9px;
+    padding: 7px;
+    &:hover {
+        background-color: blue;
+    }
+    background-color: aqua;
+}
+
+#jfk {
+    margin-bottom: 5px;
+}
+
